@@ -8,7 +8,7 @@ REST API for the Social Development Events Platform, built with Express and Mong
 2. Copy `.env.example` to `.env` and fill in your values
 3. Run `npm run dev`
 
-# Endpoints
+# Endpoints in the server application
 
 | Method | Route | Access | Purpose |
 |---|---|---|---|
